@@ -1,4 +1,4 @@
-public class DataTypes {
+public class P04_DataTypes {
   public static void main(String[] args) {
     byte b = 8;
     System.out.println(b);

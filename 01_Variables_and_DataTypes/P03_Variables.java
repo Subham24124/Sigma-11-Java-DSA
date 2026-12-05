@@ -1,4 +1,4 @@
-public class Variables {
+public class P03_Variables {
   public static void main(String[] args) {
     int a = 10;
     int b = 5;

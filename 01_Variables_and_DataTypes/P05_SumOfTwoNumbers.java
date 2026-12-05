@@ -1,4 +1,4 @@
-public class SumOfTwoNumbers {
+public class P05_SumOfTwoNumbers {
   public static void main(String[] args) {
     int a = 24;
     int b = 6;
