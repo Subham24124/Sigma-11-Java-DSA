@@ -8,8 +8,8 @@ public class P12_TypeCasting {
 
     //Conversion of char to int
     char name = 'S';
-    int number = (int) name;
-    System.out.println("ASCII value of S: " + number);
+    int ascii = (int) name;
+    System.out.println("ASCII value of S: " + ascii);
   }
   
 }
