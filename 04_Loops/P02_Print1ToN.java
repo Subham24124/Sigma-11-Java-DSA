@@ -15,5 +15,6 @@ public class P02_Print1ToN {
     System.out.println();
 
     sc.close();
+    
   }
 }
